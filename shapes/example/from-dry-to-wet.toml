@@ -1,0 +1,4 @@
+is      = "way"
+name    = "From dry to wet"
+promise = "the same three things as in the two folders, drawn a second time in lanes"
+passes  = ["sensor", "board", "barrel"]

@@ -1,0 +1,8 @@
+is      = "thing"
+name    = "Shapes"
+promise = "ways of drawing: a choice, a day, a talk, a table, swimlanes; each one a small program that runs locked in"
+order   = 5
+gives   = ["rows", "choice", "time", "talk", "ticked", "lanes", "swimlanes", "way", "passes"]
+
+[draw]
+kids = "down"

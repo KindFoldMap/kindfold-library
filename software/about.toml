@@ -4,5 +4,8 @@ promise = "from a project down to one function: what each piece promises, and wh
 order   = 4
 gives   = ["project", "part", "agreement", "class", "function", "talks_to", "keeps"]
 
+[uses]
+shapes = "../shapes"
+
 [draw]
 kids = "down"

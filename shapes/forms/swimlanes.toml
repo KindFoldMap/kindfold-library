@@ -1,0 +1,13 @@
+is   = "kind"
+like = "thing"
+says = "who does what, one after the other, over the border from one to the next"
+
+[fields.steps]
+says  = "each step: who, name, says, and after: the name of the step before it, if that is not the one above"
+show  = "table"
+label = "steps"
+
+[draw]
+shape  = "lanes"
+of     = "steps"
+colour = "#0a6f86"

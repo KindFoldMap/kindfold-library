@@ -4,5 +4,8 @@ promise = "what happens, in time: who does what from when to when, and who says 
 order   = 3
 gives   = ["timeline", "conversation"]
 
+[uses]
+shapes = "../shapes"
+
 [draw]
 kids = "down"

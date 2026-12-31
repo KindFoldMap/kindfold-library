@@ -1,0 +1,8 @@
+is   = "kind"
+like = "thing"
+says = "a way through things that lie in different folders; each folder is a lane"
+
+[draw]
+shape  = "lanes"
+of     = "passes"
+colour = "#0a6f86"

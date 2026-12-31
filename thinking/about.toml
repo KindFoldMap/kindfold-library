@@ -4,5 +4,8 @@ promise = "from the big picture to the choice: what will be different, what stay
 order   = 1
 gives   = ["picture", "idea", "question", "consideration", "makes_real", "what-makes-it-real", "what-is-not-settled"]
 
+[uses]
+shapes = "../shapes"
+
 [draw]
 kids = "down"

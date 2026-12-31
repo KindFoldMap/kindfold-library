@@ -1,0 +1,7 @@
+is   = "link"
+says = "the things a way leads through, one after the other, wherever they lie"
+back = "lies on the way"
+
+[draw]
+line   = "arrow"
+colour = "#0a6f86"

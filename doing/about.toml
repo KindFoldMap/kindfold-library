@@ -4,5 +4,8 @@ promise = "from an action to the tick behind it: who does what, in which steps, 
 order   = 2
 gives   = ["action", "job", "step", "task", "person", "needs", "which-task-is-open"]
 
+[uses]
+shapes = "../shapes"
+
 [draw]
 kids = "down"

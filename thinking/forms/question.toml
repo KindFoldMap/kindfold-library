@@ -15,5 +15,6 @@ label = "answer"
 
 [draw]
 as     = "row"
+shape  = "ticked"
 tick   = "answer"
 colour = "#b3261e"

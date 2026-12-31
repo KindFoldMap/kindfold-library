@@ -1,0 +1,10 @@
+is      = "swimlanes"
+name    = "How a dry pot gets water"
+promise = "nobody has to climb up to look, and nobody waters twice"
+steps   = [
+  { who = "sensor",  name = "feels the soil",     says = "pot 7 is at 12 of 100" },
+  { who = "program", name = "decides",            says = "two cups, it is a hot day" },
+  { who = "barrel",  name = "gives water",        says = "two cups, slowly", after = "decides" },
+  { who = "Mira",    name = "reads the message",  says = "pot 7 was thirsty", after = "decides" },
+  { who = "sensor",  name = "feels it again",     says = "pot 7 is at 58", after = "gives water" },
+]

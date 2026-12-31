@@ -1,9 +1,10 @@
 is      = "thing"
 name    = "KindFold library"
-promise = "four small libraries of concepts, each kind drawn the way that suits it; take what you need"
+promise = "small libraries of concepts, each kind drawn the way that suits it, and the ways of drawing themselves; take what you need"
 
 [uses]
 thinking = "./thinking"
 doing    = "./doing"
 telling  = "./telling"
 software = "./software"
+shapes   = "./shapes"

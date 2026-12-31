@@ -16,5 +16,6 @@ label = "done, because we saw"
 
 [draw]
 as     = "row"
+shape  = "ticked"
 tick   = "done"
 colour = "#b3261e"

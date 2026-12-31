@@ -83,7 +83,7 @@ A shape is two files in the `forms/` of any library or project: `NAME.toml` with
 function draw(box, look) { return { w: 0, h: 0, front: { w: look.T * 1.35, marks: [look.tick(0, 0, look.told(box.data[box.draw.tick]), look.T)] } }; }
 ```
 
-`box` is one concept as plain data: its name, its fields, what is inside, its links. `look` measures and breaks texts and makes marks: text, box, line, dot, tick. The answer is a size, the marks, and where the boxes inside go; the longer ones here are examples to start from. The code runs locked in: it reaches no file, no address and no other box, and after a few seconds it is stopped. If it fails, the concept is drawn as a plain box, and the page says why.
+`box` is one concept as plain data: its name, its fields, what is inside, its links. `look` measures and breaks texts and makes marks: text, box, line, dot, tick. The answer is a size, the marks, and where the boxes inside go; the longer ones here are examples to start from. **[Write your own](shapes/your-own.md)** lists everything `box` and `look` have, with a whole example: a grid that shows who waits for whom. The code runs locked in: it reaches no file, no address and no other box, and after a few seconds it is stopped. If it fails, the concept is drawn as a plain box, and the page says why.
 
 ## When does a kind belong in here?
 

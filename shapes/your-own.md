@@ -10,6 +10,7 @@ Swimlanes show an order. A grid shows at one look who waits for whom: each thing
 
 ```js
 function draw(box, look) {
+  if (!box.inside.length) return { w: 0, h: 0 };
   const L = box.inside, T = look.T, side = Math.max(...L.map(k => look.long(k.name))) + T, wide = side, high = T * 2, marks = [];
   L.forEach((k, i) => {
     marks.push(look.text(k.name, 0, high * (i + 1) + 4, side));                    // the row
@@ -17,7 +18,7 @@ function draw(box, look) {
     L.forEach((m, j) => {
       const x = side + j * wide, y = high * (i + 1);
       marks.push(look.box(x, y, wide, high, { line: 'line' }));
-      if ([].concat(k.data.waits_for || []).includes(m.name.toLowerCase())) marks.push(look.dot(x + wide / 2, y + high / 2, 5, { ink: 'bad' }));
+      if (box.links.some(l => l.name === 'waits_for' && l.from === i && l.to === j)) marks.push(look.dot(x + wide / 2, y + high / 2, 5, { ink: 'bad' }));
     });
   });
   return { w: side + L.length * wide, h: high * (L.length + 1), marks };
@@ -41,6 +42,7 @@ says = "a grid: each thing inside is a row and a column, with a dot where the ro
 | `box.data` | its fields, as they stand in the file |
 | `box.draw` | what stands under `[draw]`, from the kind and from the concept itself |
 | `box.inside` | the concepts inside. Each has `i`, `name`, `says`, `data`, `draw`, and `w`, `h`: the room it needs |
+| `box.links` | the links among the boxes inside: `from` and `to` are their numbers `i`, with `name`, `says`, `colour`, `dashed`. Use these and not the words in `data`: a file may write a link in several ways |
 | `box.away` | by the name of a link: the things it points at, wherever they lie. Each has `name`, `says`, `kind`, `where`, `data`, and `to`, its number |
 
 ## What helps you: `look`
@@ -55,6 +57,7 @@ says = "a grid: each thing inside is a row and a column, with a dot where the ro
 | `look.line(x, y, x2, y2, { ink, thick, arrow, dashed })` | a line |
 | `look.dot(x, y, radius, { ink })`, `look.tick(x, y, on, size)` | a dot, a checkbox |
 | `look.move(marks, dx, dy)` | the same marks somewhere else |
+| `look.told(value)`, `look.str(value)` | whether a field says anything, and what it says as one text |
 
 `ink` and `line` are colours: `"black"`, `"grey"`, `"good"`, `"bad"`, `"white"`, `"line"`, or like `"#1f5fbf"`. A word that isn't known is passed over without a sound, so look at the picture. A box with `to` leads to the real thing when somebody taps it.
 

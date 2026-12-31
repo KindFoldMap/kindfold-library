@@ -13,6 +13,12 @@ function draw(box, look) {
   who.forEach((w, k) => { const h = Math.max(...cards.filter((_, j) => lane[j] === k).map(c => c.h)) + 2 * PAD + 8; marks.push(look.box(0, y, right, h, { fill: k % 2 ? .86 : .93 }), text(w, PAD, y + PAD + 4, left - PAD - 8, { bold: true })); Y.push([y, h]); y += h; });
   const P = cards.map((c, j) => ({ x: X[col[j]], y: Y[lane[j]][0] + (Y[lane[j]][1] - c.h) / 2, w: c.w, h: c.h }));
   P.forEach((p, j) => { if (items[j].node) inside.push({ i: items[j].node.i, x: p.x, y: p.y }); else marks.push(look.box(p.x, p.y, p.w, p.h, { fill: 'white', line: 'line', thick: 1.2, round: 6, to: items[j].to }), ...look.move(cards[j].L, p.x, p.y)); });
-  before.forEach((L, j) => { for (const [b, name] of L) { const p = P[b], q = P[j], ahead = q.x >= p.x + p.w, xm = (ahead ? p.x + p.w : p.x + p.w) + gap * .45, a = [p.x + p.w, p.y + p.h / 2], z = [q.x, q.y + q.h / 2]; if (!ahead) { marks.push(look.line(p.x + p.w / 2, p.y + (q.y > p.y ? p.h : 0), q.x + q.w / 2, q.y + (q.y > p.y ? 0 : q.h), { arrow: true, dashed: true, ink: 'grey' })); continue; } if (Math.abs(a[1] - z[1]) < 1) marks.push(look.line(...a, ...z, { arrow: true, ink: 'black' })); else marks.push(look.line(...a, xm, a[1], { ink: 'black' }), look.line(xm, a[1], xm, z[1], { ink: 'black' }), look.line(xm, z[1], ...z, { arrow: true, ink: 'black' })); } });
+  // an arrow keeps to the free strips: beside the columns, and along the upper edge of a lane when a card stands in between; it never runs over a card
+  before.forEach((L, j) => { for (const [b] of L) {
+    const p = P[b], q = P[j], ahead = col[j] > col[b], out = X[col[b] + 1] - gap * .55, a = [p.x + p.w, p.y + p.h / 2], strip = Y[lane[j]][0] + 6, block = items.some((_, k) => lane[k] === lane[j] && col[k] > col[b] && col[k] < col[j]), K = [a];
+    if (!ahead) K.push([out, a[1]], [out, strip], [q.x + q.w / 2, strip], [q.x + q.w / 2, q.y]);
+    else { const z = [q.x, q.y + q.h / 2], into = X[col[j]] - gap * .45; if (block) K.push([out, a[1]], [out, strip], [into, strip], [into, z[1]], z); else if (Math.abs(a[1] - z[1]) < 1) K.push(z); else K.push([out, a[1]], [out, z[1]], z); }
+    for (let k = 1; k < K.length; k++) marks.push(look.line(...K[k - 1], ...K[k], { ink: ahead ? 'black' : 'grey', dashed: !ahead, arrow: k === K.length - 1 }));
+  } });
   return { w: right, h: y, marks, inside };
 }

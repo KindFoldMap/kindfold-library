@@ -1,6 +1,6 @@
 # A shape of your own
 
-You know something that no shape here shows well? Write one. It takes two files in the `forms/` of your project: `NAME.toml` with `is = "shape"` and what it `says`, and `NAME.js` with one function, `draw(box, look)`. A kind then says `shape = "NAME"` under `[draw]`. KindFold itself needs no change.
+You know something that no shape here shows well? Write one. It takes two files in the `forms/` of your project: `NAME.toml` with `is = "shape"` and what it `says`, and `NAME.js` with one function, `draw(box, look)`. A kind then says `shape = "NAME"` under `[draw]`. KindFoldMap itself needs no change.
 
 ## An example: who waits for whom
 

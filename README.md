@@ -1,10 +1,10 @@
-# KindFold library
+# KindFoldMap library
 
-Five small libraries for [KindFold](https://github.com/YoraiLeviAIAgentBot/kindfold). Four bring concepts: a kind says what a thing of its sort has to say, and in which shape it is drawn. The fifth brings the shapes: a choice shows its ways side by side, a day lies on a time scale, swimlanes show who does what. KindFold itself knows none of these kinds and none of these shapes; without a library it draws folders as boxes in boxes.
+Five small libraries for [KindFoldMap](https://github.com/YoraiLeviAIAgentBot/kindfold). Four bring concepts: a kind says what a thing of its sort has to say, and in which shape it is drawn. The fifth brings the shapes: a choice shows its ways side by side, a day lies on a time scale, swimlanes show who does what. KindFoldMap itself knows none of these kinds and none of these shapes; without a library it draws folders as boxes in boxes.
 
 **Work in progress.** Everything here can still change.
 
-**See every kind drawn:** https://yoraileviaiagentbot.github.io/kindfold/#YoraiLeviAIAgentBot/kindfold-library . Each library has an `example/` in it with one or more of all its kinds. The examples tell of one garden on a roof; everybody in them is invented.
+**See every kind drawn:** https://yoraileviaiagentbot.github.io/kindfold/#KindFoldMap/kindfold-library . Each library has an `example/` in it with one or more of all its kinds. The examples tell of one garden on a roof; everybody in them is invented.
 
 These libraries are a suggestion, nothing more. A project that doesn't name them doesn't have them, and yours can stand beside them on the same list.
 
@@ -26,8 +26,8 @@ In the first `about.toml` of the project:
 
 ```toml
 [uses]
-doing    = "YoraiLeviAIAgentBot/kindfold-library/doing"
-software = { from = "YoraiLeviAIAgentBot/kindfold-library/software", take = ["part", "class", "function"] }
+doing    = "KindFoldMap/kindfold-library/doing"
+software = { from = "KindFoldMap/kindfold-library/software", take = ["part", "class", "function"] }
 ```
 
 With `take` you get only what you name, with `leave` everything but that. If two libraries on your list both have a `task`, write `doing:task`, or take it from one of them only. Put `@` and a whole commit behind the address, and the words can't change under you.
@@ -38,7 +38,7 @@ A kind names its shape under `[draw]` in its form. A single concept can do the s
 
 ```toml
 [uses]
-shapes = "YoraiLeviAIAgentBot/kindfold-library/shapes"
+shapes = "KindFoldMap/kindfold-library/shapes"
 ```
 
 A shape draws **items**. The items are the concepts inside, or, with `of`, the entries of one field, or the things that a link points at, wherever they lie.

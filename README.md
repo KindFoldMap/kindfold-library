@@ -70,6 +70,6 @@ What a concept says beyond its shape is never left out: it stands below.
 
 When a second project, quite different from the first, needs the same one. Until then it stays in the `forms/` of the project that thought of it.
 
-There is no `about.toml` at the top of this repository: each library is a folder that stands alone, and `kindfold check thinking` checks one of them.
+This repository uses its own libraries like any other project does: its `about.toml` has all four on its list. Each folder also stands alone; `kindfold check thinking` checks one of them.
 
 MIT licence.

@@ -1,6 +1,7 @@
 is   = "kind"
 like = "thing"
 says = "a piece inside one program, with one promise"
+side = ["makes_real", "talks_to", "inside", "links"]
 face = "design"
 
 [fields.takes]

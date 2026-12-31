@@ -1,6 +1,8 @@
 is   = "kind"
 like = "thing"
 says = "a thought that would stay true if everything built on it were made anew"
+why  = "if the program is made anew, this must still hold; so a change here is weighed longer than a change in code"
+side = ["makes_real", "examples", "links", "kind"]
 face = "idea"
 
 [fields.examples]

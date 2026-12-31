@@ -1,6 +1,8 @@
 is   = "kind"
 like = "thing"
 says = "something weighed: the ways there are, and which one was chosen, and why"
+why  = "whoever asks later why it is so finds the other ways here, and need not weigh them again"
+side = ["chosen", "because", "options", "links", "kind"]
 face = "idea"
 must = ["options"]
 

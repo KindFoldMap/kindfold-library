@@ -1,6 +1,7 @@
 is   = "kind"
 like = "thing"
 says = "something nobody knows yet"
+side = ["answer", "answered_by", "links", "kind"]
 face = "idea"
 
 [fields.answered_by]

@@ -1,0 +1,6 @@
+is      = "task"
+name    = "Carry it up"
+promise = "empty, on a day without wind"
+who     = "everybody"
+needs   = "buy-the-barrel"
+order   = 3

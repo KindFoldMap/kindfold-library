@@ -1,0 +1,14 @@
+is   = "kind"
+like = "thing"
+says = "a thought that would stay true if everything built on it were made anew"
+face = "idea"
+
+[fields.examples]
+example = '[{given = "", get = ""}]'
+says    = "what has to be true for everything that makes this idea real: given this, one gets that"
+show    = "table"
+label   = "for example"
+
+[draw]
+colour = "#8a5a10"
+size   = 2

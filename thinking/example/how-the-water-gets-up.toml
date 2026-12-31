@@ -1,0 +1,11 @@
+is      = "consideration"
+name    = "How does the water get to the roof?"
+promise = "forty litres on a hot day, and four floors"
+chosen  = "a rain barrel up there"
+because = "it works on days when nobody is at home"
+order   = 2
+options = [
+  { name = "carry it",               for = "costs nothing",                       against = "nobody does it for a whole summer" },
+  { name = "a hose from the kitchen", for = "never runs dry",                     against = "a window on the top floor stays open all day" },
+  { name = "a rain barrel up there", for = "the water is already on the roof",    against = "empty after ten days without rain" },
+]

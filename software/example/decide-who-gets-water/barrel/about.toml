@@ -1,0 +1,5 @@
+is        = "class"
+name      = "Barrel"
+promise   = "knows how much is left, and gives no cup that isn't there"
+remembers = ["litres left", "litres it can hold"]
+order     = 2

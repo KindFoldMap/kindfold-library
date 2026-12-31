@@ -1,0 +1,6 @@
+is       = "part"
+name     = "Feel the soil"
+promise  = "says every hour how damp each pot is, and says so when it can't tell"
+talks_to = "decide-who-gets-water"
+keeps    = "from-soil-to-water"
+order    = 1

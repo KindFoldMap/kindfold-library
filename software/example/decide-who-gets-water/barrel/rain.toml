@@ -1,0 +1,6 @@
+is      = "function"
+name    = "rain"
+promise = "adds what fell, and lets the rest run over"
+takes   = "litres"
+gives   = "nothing"
+order   = 1

@@ -1,0 +1,6 @@
+is      = "function"
+name    = "days_left"
+promise = "how long it lasts if tomorrow is like today"
+takes   = "nothing"
+gives   = "days"
+order   = 3

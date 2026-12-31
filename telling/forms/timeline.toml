@@ -1,0 +1,22 @@
+is   = "kind"
+like = "thing"
+says = "what happens when: a track for each one who takes part"
+face = "idea"
+must = ["times"]
+drop = ["promise"]
+
+[fields.times]
+example = '[{who = "", says = "", from = 0, to = 1}]'
+says    = "who does what, from when to when; without a to it is one moment"
+show    = "table"
+label   = ""
+
+[fields.unit]
+says  = "what the numbers count: h, min, s, days"
+show  = "text"
+label = "in"
+
+[draw]
+shape  = "time"
+of     = "times"
+colour = "#c2410c"

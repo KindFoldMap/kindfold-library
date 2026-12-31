@@ -1,0 +1,19 @@
+is   = "kind"
+like = "thing"
+says = "something nobody knows yet"
+face = "idea"
+
+[fields.answered_by]
+says  = "what would tell us"
+show  = "text"
+label = "what would tell us"
+
+[fields.answer]
+says  = "what we found out; left out as long as nobody knows"
+show  = "text"
+label = "answer"
+
+[draw]
+as     = "row"
+tick   = "answer"
+colour = "#b3261e"

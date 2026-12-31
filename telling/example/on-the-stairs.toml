@@ -1,0 +1,12 @@
+is      = "conversation"
+name    = "On the stairs"
+promise = "two people find out that both of them watered"
+order   = 2
+lines   = [
+  { who = "Mira",  says = "I gave them water this morning, the soil was quite dark already." },
+  { who = "Jonas", says = "So did I. At six." },
+  { who = "Mira",  says = "Then they had it twice!", at = 3 },
+  { who = "Jonas", says = "Then they had it twice!", at = 3 },
+  { who = "Jonas", says = "We need a list on the door." },
+  { who = "Mira",  says = "I write it. You hang it up." },
+]

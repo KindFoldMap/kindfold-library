@@ -1,0 +1,6 @@
+is      = "function"
+name    = "take"
+promise = "takes this many cups out, or fewer when there are fewer"
+takes   = "cups"
+gives   = "cups"
+order   = 2

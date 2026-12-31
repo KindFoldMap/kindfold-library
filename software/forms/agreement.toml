@@ -1,0 +1,22 @@
+is   = "kind"
+like = "thing"
+says = "what goes over the border between two parts; whoever builds one side needs only this"
+face = "design"
+must = ["messages"]
+
+[fields.messages]
+example = '[{name = "", says = "", from = "", to = ""}]'
+says    = "everything that may go over the border"
+show    = "table"
+label   = "goes over it"
+
+[fields.never_crosses]
+says  = "what must stay on its own side"
+show  = "text"
+label = "never goes over it"
+
+[draw]
+shape  = "rows"
+of     = "messages"
+cells  = ["from", "to"]
+colour = "#8a5a10"

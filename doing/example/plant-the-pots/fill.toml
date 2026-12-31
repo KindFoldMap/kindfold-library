@@ -1,0 +1,5 @@
+is      = "step"
+name    = "Fill them"
+promise = "a hand of gravel, then soil up to two fingers below the rim"
+check   = "no pot is heavier than one person can lift"
+order   = 2

@@ -1,0 +1,8 @@
+is      = "thing"
+name    = "Before the summer"
+promise = "what is still missing, and who takes it"
+order   = 3
+
+[draw]
+shape = "rows"
+cells = ["who"]

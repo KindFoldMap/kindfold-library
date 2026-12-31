@@ -1,0 +1,5 @@
+is      = "step"
+name    = "Set the plants"
+promise = "one in each pot, as deep as it stood before"
+check   = "each one stands by itself when the stick is gone"
+order   = 3

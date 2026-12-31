@@ -1,0 +1,8 @@
+is       = "idea"
+name     = "Roots need water and air"
+promise  = "a pot that is always wet kills a plant as surely as one that is always dry"
+order    = 1
+examples = [
+  { given = "soil dry to the depth of a finger", get = "water it" },
+  { given = "soil still damp",                   get = "wait a day" },
+]

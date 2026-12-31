@@ -1,0 +1,8 @@
+is      = "consideration"
+name    = "Small tomatoes or big ones?"
+promise = "there is room for one kind only"
+order   = 3
+options = [
+  { name = "small ones", for = "ripe three weeks earlier",   against = "many to pick" },
+  { name = "big ones",   for = "a whole supper from four",   against = "the wind breaks them" },
+]

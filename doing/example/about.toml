@@ -1,0 +1,7 @@
+is      = "action"
+name    = "Build a garden on the roof"
+promise = "so that there is something green to sit in when the street is hot"
+who     = "the people of the house"
+
+[draw]
+kids = "down"

@@ -1,0 +1,7 @@
+is        = "function"
+name      = "how_many_cups"
+promise   = "the cups one pot gets this morning"
+takes     = "damp: int, hot: bool"
+gives     = "int"
+made_with = "Python"
+order     = 1

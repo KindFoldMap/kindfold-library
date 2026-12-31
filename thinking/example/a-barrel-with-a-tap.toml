@@ -1,0 +1,5 @@
+is         = "thing"
+name       = "The barrel with a slow tap"
+promise    = "gives each pot a cup in the morning, and then stops"
+makes_real = "roots-need-air"
+order      = 6

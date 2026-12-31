@@ -1,0 +1,8 @@
+is      = "thing"
+name    = "Doing"
+promise = "from an action to the tick behind it: who does what, in which steps, and how one sees that it is done"
+order   = 2
+gives   = ["action", "job", "step", "task", "person", "needs", "which-task-is-open"]
+
+[draw]
+kids = "down"

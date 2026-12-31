@@ -1,0 +1,14 @@
+is      = "timeline"
+name    = "The day on the roof"
+promise = "the water is given before the sun comes round the chimney"
+order   = 1
+unit    = "h"
+times   = [
+  { who = "sun",      says = "on the pots",             from = 10,   to = 18 },
+  { who = "barrel",   says = "drips into every pot",    from = 6,    to = 7.5 },
+  { who = "barrel",   says = "a second time, a little", from = 19,   to = 19.5 },
+  { who = "Mira",     says = "looks after the leaves",  from = 7,    to = 7.5 },
+  { who = "Jonas",    says = "puts up the shade",       from = 9.5,  to = 10 },
+  { who = "everybody", says = "eats up there",          from = 19.5, to = 22 },
+  { who = "everybody", says = "the first tomato",       from = 20 },
+]

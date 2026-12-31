@@ -1,0 +1,5 @@
+is      = "step"
+name    = "Make holes"
+promise = "every pot gets five holes in its bottom"
+check   = "water runs through in less than a minute"
+order   = 1

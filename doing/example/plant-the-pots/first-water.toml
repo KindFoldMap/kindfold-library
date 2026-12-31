@@ -1,0 +1,5 @@
+is      = "step"
+name    = "Give the first water"
+promise = "slowly, until it comes out below"
+check   = "the soil is dark on top, and no puddle stands on it"
+order   = 4

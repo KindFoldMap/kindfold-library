@@ -1,0 +1,27 @@
+is   = "kind"
+like = "thing"
+says = "something weighed: the ways there are, and which one was chosen, and why"
+face = "idea"
+must = ["options"]
+
+[fields.options]
+example = '[{name = "", for = "", against = ""}, {name = "", for = "", against = ""}]'
+says    = "the ways there are, each with what speaks for it and what against it"
+show    = "table"
+label   = "the ways"
+
+[fields.chosen]
+says  = "the name of the way that was taken; left out as long as it is open"
+show  = "text"
+label = "chosen"
+
+[fields.because]
+says  = "the reason that weighed most"
+show  = "text"
+label = "because"
+
+[draw]
+shape  = "choice"
+of     = "options"
+chosen = "chosen"
+colour = "#8a5a10"

@@ -1,0 +1,10 @@
+is            = "agreement"
+name          = "From the soil to the water"
+promise       = "whoever feels and whoever decides can be built by two people who never met"
+never_crosses = "which sensor it is, and how it is wired"
+order         = 2
+messages      = [
+  { name = "damp", says = "pot 7 is at 31 of 100",        from = "feel the soil", to = "decide" },
+  { name = "dumb", says = "pot 7 has said nothing for two hours", from = "feel the soil", to = "decide" },
+  { name = "ask",  says = "how is pot 7 right now?",      from = "decide", to = "feel the soil" },
+]

@@ -1,0 +1,6 @@
+is          = "question"
+name        = "Does the roof carry a full barrel?"
+promise     = "two hundred litres weigh as much as three people, and they never go home"
+answered_by = "the plan of the house, or whoever built it"
+answer      = "yes, beside the chimney, where the wall stands below"
+order       = 4

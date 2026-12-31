@@ -1,0 +1,8 @@
+is      = "thing"
+name    = "Telling"
+promise = "what happens, in time: who does what from when to when, and who says what to whom"
+order   = 3
+gives   = ["timeline", "conversation"]
+
+[draw]
+kids = "down"

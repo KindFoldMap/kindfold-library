@@ -1,0 +1,7 @@
+is      = "view"
+order   = 6
+asks    = "What do we not know, or not decide yet?"
+of      = ["question", "consideration"]
+look    = ["answer", "chosen"]
+missing = true
+silent  = "open"

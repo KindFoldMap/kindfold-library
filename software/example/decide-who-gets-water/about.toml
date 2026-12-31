@@ -1,0 +1,5 @@
+is      = "part"
+name    = "Decide who gets water"
+promise = "never waters a pot that is still damp, and never empties the barrel for one pot"
+keeps   = "from-soil-to-water"
+order   = 3

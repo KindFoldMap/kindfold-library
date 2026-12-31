@@ -1,0 +1,7 @@
+is      = "task"
+name    = "Buy a barrel"
+promise = "two hundred litres, with a lid because of the mosquitoes"
+who     = "Jonas"
+done    = "it stands in the yard"
+needs   = "ask-about-the-weight"
+order   = 2

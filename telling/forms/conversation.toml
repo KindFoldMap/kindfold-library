@@ -1,0 +1,17 @@
+is   = "kind"
+like = "thing"
+says = "who says what, one after the other or at the same time"
+face = "idea"
+must = ["lines"]
+drop = ["promise"]
+
+[fields.lines]
+example = '[{who = "", says = ""}, {who = "", says = ""}]'
+says    = "what was said, in its order; two lines with the same at were said at once"
+show    = "table"
+label   = ""
+
+[draw]
+shape  = "talk"
+of     = "lines"
+colour = "#0a6f86"

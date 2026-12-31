@@ -1,0 +1,8 @@
+is      = "thing"
+name    = "Software"
+promise = "from a project down to one function: what each piece promises, and what goes over the borders between them"
+order   = 4
+gives   = ["project", "part", "agreement", "class", "function", "talks_to", "keeps"]
+
+[draw]
+kids = "down"

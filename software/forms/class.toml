@@ -2,6 +2,11 @@ is   = "kind"
 like = "thing"
 says = "functions that share one memory"
 face = "code"
+example = '''
+name      = "Bill"
+promise   = "keeps one evening together"
+remembers = ["the dishes", "who shared them"]
+'''
 
 [fields.remembers]
 says  = "what it holds between two calls"

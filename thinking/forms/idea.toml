@@ -4,6 +4,14 @@ says = "a thought that would stay true if everything built on it were made anew"
 why  = "if the program is made anew, this must still hold; so a change here is weighed longer than a change in code"
 side = ["makes_real", "examples", "links", "kind"]
 face = "idea"
+example = '''
+name     = "Shares add up to the bill"
+promise  = "whatever is shared, and among however many, no cent appears or is lost"
+examples = [
+  {total = 1000, people = 3, pay = "334, 333, 333"},
+  {total = 900, people = 3, pay = "300, 300, 300"},
+]
+'''
 
 [fields.examples]
 example = '[{given = "", get = ""}]'

@@ -2,6 +2,11 @@ is   = "kind"
 like = "thing"
 says = "something with its own version, built and given out by itself"
 face = "design"
+example = '''
+name    = "Evening out"
+version = "1.2"
+promise = "friends split a bill before the waiter is back"
+'''
 
 [draw]
 colour = "#1f5fbf"

@@ -3,6 +3,10 @@ like = "thing"
 says = "a piece inside one program, with one promise"
 side = ["makes_real", "talks_to", "inside", "links"]
 face = "design"
+example = '''
+name    = "The sums"
+promise = "says what each one pays, and the shares add up to the bill"
+'''
 
 [fields.takes]
 says  = "for kindfold try: what goes into the program, by name"

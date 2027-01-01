@@ -2,6 +2,10 @@ is   = "kind"
 like = "thing"
 says = "a piece of work, done in steps"
 face = "design"
+example = '''
+name    = "Settle the evening"
+promise = "before anybody leaves, each one knows what to pay, and to whom"
+'''
 
 [draw]
 colour = "#7b2d8e"

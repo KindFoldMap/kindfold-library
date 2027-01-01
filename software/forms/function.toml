@@ -3,6 +3,12 @@ like = "thing"
 says = "one thing a program can be asked to do"
 face = "code"
 drop = ["promise"]
+example = '''
+name    = "split"
+promise = "shares a sum evenly, and no cent is lost"
+takes   = "total in cents, people"
+gives   = "what each one pays"
+'''
 
 [fields.takes]
 says  = "what it is given"

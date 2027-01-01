@@ -3,6 +3,15 @@ like = "thing"
 says = "what goes over the border between two parts; whoever builds one side needs only this"
 face = "design"
 must = ["messages"]
+example = '''
+name     = "What the screen gets from the sums"
+promise  = "the screen can be drawn anew without touching the sums"
+messages = [
+  {name = "bill", says = "each dish and its price", from = "screen", to = "sums"},
+  {name = "shares", says = "what each one pays", from = "sums", to = "screen"},
+]
+never_crosses = "who sat at the table"
+'''
 
 [fields.messages]
 example = '[{name = "", says = "", from = "", to = ""}]'

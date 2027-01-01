@@ -5,6 +5,16 @@ why  = "whoever asks later why it is so finds the other ways here, and need not 
 side = ["chosen", "because", "options", "links", "kind"]
 face = "idea"
 must = ["options"]
+example = '''
+name    = "Who gets the cent that is left over?"
+promise = "nobody argues about a cent"
+options = [
+  {name = "whoever pays the bill", for = "one rule, easy to explain", against = "it is always the same person"},
+  {name = "somebody by chance", for = "fair in the long run", against = "the same bill gives another answer each time"},
+]
+chosen  = "whoever pays the bill"
+because = "the same bill always gives the same answer"
+'''
 
 [fields.options]
 example = '[{name = "", for = "", against = ""}, {name = "", for = "", against = ""}]'

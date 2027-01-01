@@ -4,6 +4,15 @@ says = "what happens when: a track for each one who takes part"
 face = "idea"
 must = ["times"]
 drop = ["promise"]
+example = '''
+name  = "The evening"
+unit  = "min"
+times = [
+  {who = "Mira", says = "pays the whole bill", from = 0, to = 2},
+  {who = "App", says = "works out the shares", from = 2, to = 3},
+  {who = "Ben", says = "pays their share back", from = 3, to = 8},
+]
+'''
 
 [fields.times]
 example = '[{who = "", says = "", from = 0, to = 1}]'

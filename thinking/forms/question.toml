@@ -3,6 +3,11 @@ like = "thing"
 says = "something nobody knows yet"
 side = ["answer", "answered_by", "links", "kind"]
 face = "idea"
+example = '''
+name        = "Do people want to share the tip, too?"
+promise     = "then the tip gets a line of its own"
+answered_by = "five evenings with friends, and what they do without being asked"
+'''
 
 [fields.answered_by]
 says  = "what would tell us"

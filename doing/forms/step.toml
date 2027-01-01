@@ -3,6 +3,11 @@ like = "thing"
 says = "one step of a job, with a check at its end"
 face = "design"
 must = ["check"]
+example = '''
+name    = "Add up what each one had"
+promise = "one sum for each person"
+check   = "the sums together are the bill, to the cent"
+'''
 
 [fields.check]
 says  = "how one sees that it is done"

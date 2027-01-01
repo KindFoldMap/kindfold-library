@@ -4,6 +4,12 @@ says = "something one of us still has to do, or has done"
 side = ["who", "done", "needs", "links"]
 face = "design"
 must = ["who"]
+example = '''
+name    = "Split the bill evenly"
+promise = "nobody has to do sums at the table"
+who     = "Mira"
+done    = "10.00 for three people came out as 3.34, 3.33 and 3.33"
+'''
 
 [fields.who]
 says  = "who does it"

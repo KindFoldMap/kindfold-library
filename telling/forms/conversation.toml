@@ -4,6 +4,13 @@ says = "who says what, one after the other or at the same time"
 face = "idea"
 must = ["lines"]
 drop = ["promise"]
+example = '''
+name  = "At the table"
+lines = [
+  {who = "Ben", says = "I only had the soup."},
+  {who = "Mira", says = "Then you pay for the soup, and we share the rest."},
+]
+'''
 
 [fields.lines]
 example = '[{who = "", says = ""}, {who = "", says = ""}]'

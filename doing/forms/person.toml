@@ -2,6 +2,10 @@ is   = "kind"
 like = "thing"
 says = "somebody who takes part, or something outside that we don't build"
 face = "idea"
+example = '''
+name    = "Mira"
+promise = "has the bill, and pays it for all"
+'''
 
 [draw]
 colour = "#55555f"

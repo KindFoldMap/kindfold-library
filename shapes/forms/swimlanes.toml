@@ -1,6 +1,16 @@
 is   = "kind"
 like = "thing"
 says = "who does what, one after the other, over the border from one to the next"
+example = '''
+name    = "Paying together"
+promise = "one pays the restaurant, the others pay them back"
+steps   = [
+  {who = "Mira", name = "takes a photo of the bill"},
+  {who = "App", name = "reads the sums"},
+  {who = "Ben", name = "marks what was theirs"},
+  {who = "App", name = "says who pays what"},
+]
+'''
 
 [fields.steps]
 says  = "each step: who, name, says, and after: the name of the step before it, if that is not the one above"

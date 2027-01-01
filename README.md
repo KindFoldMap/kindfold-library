@@ -26,8 +26,8 @@ In the first `about.toml` of the project:
 
 ```toml
 [uses]
-doing    = "KindFoldMap/kindfold-library/doing@v0.1.0"
-software = { from = "KindFoldMap/kindfold-library/software@v0.1.0", take = ["part", "class", "function"] }
+doing    = "KindFoldMap/kindfold-library/doing@v0.2.0"
+software = { from = "KindFoldMap/kindfold-library/software@v0.2.0", take = ["part", "class", "function"] }
 ```
 
 With `take` you get only what you name, with `leave` everything but that. If two libraries on your list both have a `task`, write `doing:task`, or take it from one of them only. The version behind the `@` keeps the words as they are until you write another one.
@@ -38,7 +38,7 @@ A kind names its shape under `[draw]` in its form. A single concept can do the s
 
 ```toml
 [uses]
-shapes = "KindFoldMap/kindfold-library/shapes@v0.1.0"
+shapes = "KindFoldMap/kindfold-library/shapes@v0.2.0"
 ```
 
 A shape draws **items**. The items are the concepts inside, or, with `of`, the entries of one field, or the things that a link points at, wherever they lie.

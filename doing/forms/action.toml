@@ -2,6 +2,11 @@ is   = "kind"
 like = "thing"
 says = "somebody does something, for a reason"
 face = "idea"
+example = '''
+name    = "Ask who had what"
+promise = "nobody pays for a dish they didn’t order"
+who     = "Ben"
+'''
 
 [fields.who]
 says  = "who does it"

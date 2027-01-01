@@ -2,5 +2,6 @@ is      = "task"
 name    = "Ask how much the roof carries"
 promise = "before anybody buys a barrel"
 who     = "Mira"
-done    = "the plan of the house says 300 kilos beside the chimney"
+done    = true
+saw     = "the plan of the house says 300 kilos beside the chimney"
 order   = 1

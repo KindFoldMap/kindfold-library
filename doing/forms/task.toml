@@ -1,14 +1,15 @@
 is   = "kind"
 like = "thing"
 says = "something one of us still has to do, or has done"
-side = ["who", "done", "needs", "links"]
+side = ["who", "done", "saw", "needs", "links"]
 face = "design"
 must = ["who"]
 example = '''
 name    = "Split the bill evenly"
 promise = "nobody has to do sums at the table"
 who     = "Mira"
-done    = "10.00 for three people came out as 3.34, 3.33 and 3.33"
+done    = true
+saw     = "10.00 for three people came out as 3.34, 3.33 and 3.33"
 '''
 
 [fields.who]
@@ -17,9 +18,26 @@ show  = "text"
 label = "who"
 
 [fields.done]
-says  = "what we saw when it was done; left out as long as it is open"
+says  = "true when it is done; left out as long as it is open"
 show  = "text"
-label = "done, because we saw"
+label = "done"
+
+[fields.saw]
+says  = "what one saw when it was done; may be left out"
+show  = "text"
+label = "what we saw"
+
+[does.finish]
+label = "Tick it"
+undo  = "Open it again"
+says  = "it is done"
+flips = "done"
+
+[does.say_why]
+label = "Say what you saw"
+says  = "how one knows that it is done"
+asks  = "What did you see when it was done?"
+sets  = "saw"
 
 [draw]
 as     = "row"

@@ -55,11 +55,11 @@ says = "a grid: each thing inside is a row and a column, with a dot where the ro
 | `look.text(text, x, y, width, { px, ink, bold })` | a text that breaks at this width; its `h` says how high it got |
 | `look.box(x, y, w, h, { fill, line, thick, round, to })` | a box; `fill` is a number from 0 to 1 (how pale its concept's colour gets), `"white"` or `"ink"` |
 | `look.line(x, y, x2, y2, { ink, thick, arrow, dashed })` | a line |
-| `look.dot(x, y, radius, { ink })`, `look.tick(x, y, on, size)` | a dot, a checkbox |
+| `look.dot(x, y, radius, { ink })`, `look.tick(x, y, on, size, { shows, to })` | a dot, a checkbox; `shows` is the name of the field that it stands for, of the box it is drawn in |
 | `look.move(marks, dx, dy)` | the same marks somewhere else |
 | `look.told(value)`, `look.str(value)` | whether a field says anything, and what it says as one text |
 
-`ink` and `line` are colours: `"black"`, `"grey"`, `"good"`, `"bad"`, `"white"`, `"line"`, or like `"#1f5fbf"`. A word that isn't known is passed over without a sound, so look at the picture. A box with `to` leads to the real thing when somebody taps it.
+`ink` and `line` are colours: `"black"`, `"grey"`, `"good"`, `"bad"`, `"white"`, `"line"`, or like `"#1f5fbf"`. A word that isn't known is passed over without a sound, so look at the picture. A box with `to` leads to the real thing when somebody taps it. A tick with `shows` is set by the map itself, from that field; a tap on it does what the kind of the box says one can do with the field (`[does.NAME]` with `flips`), and nothing when the kind says nothing about it.
 
 ## What you give back
 

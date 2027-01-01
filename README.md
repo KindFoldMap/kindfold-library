@@ -26,8 +26,8 @@ In the first `about.toml` of the project:
 
 ```toml
 [uses]
-doing    = "KindFoldMap/kindfold-library/doing@v0.2.0"
-software = { from = "KindFoldMap/kindfold-library/software@v0.2.0", take = ["part", "class", "function"] }
+doing    = "KindFoldMap/kindfold-library/doing@v0.3.0"
+software = { from = "KindFoldMap/kindfold-library/software@v0.3.0", take = ["part", "class", "function"] }
 ```
 
 With `take` you get only what you name, with `leave` everything but that. If two libraries on your list both have a `task`, write `doing:task`, or take it from one of them only. The version behind the `@` keeps the words as they are until you write another one.
@@ -38,7 +38,7 @@ A kind names its shape under `[draw]` in its form. A single concept can do the s
 
 ```toml
 [uses]
-shapes = "KindFoldMap/kindfold-library/shapes@v0.2.0"
+shapes = "KindFoldMap/kindfold-library/shapes@v0.3.0"
 ```
 
 A shape draws **items**. The items are the concepts inside, or, with `of`, the entries of one field, or the things that a link points at, wherever they lie.
@@ -80,7 +80,7 @@ What a concept says beyond its shape is never left out: it stands below.
 A shape is two files in the `forms/` of any library or project: `NAME.toml` with `is = "shape"` and what it `says`, and `NAME.js` with one function. This is all of `ticked`:
 
 ```js
-function draw(box, look) { return { w: 0, h: 0, front: { w: look.T * 1.35, marks: [look.tick(0, 0, look.told(box.data[box.draw.tick]), look.T)] } }; }
+function draw(box, look) { return { w: 0, h: 0, front: { w: look.T * 1.35, marks: [look.tick(0, 0, look.told(box.data[box.draw.tick]), look.T, { shows: box.draw.tick })] } }; }
 ```
 
 `box` is one concept as plain data: its name, its fields, what is inside, its links. `look` measures and breaks texts and makes marks: text, box, line, dot, tick. The answer is a size, the marks, and where the boxes inside go; the longer ones here are examples to start from. **[Write your own](shapes/your-own.md)** lists everything `box` and `look` have, with a whole example: a grid that shows who waits for whom. The code runs locked in: it reaches no file, no address and no other box, and after a few seconds it is stopped. If it fails, the concept is drawn as a plain box, and the page says why.

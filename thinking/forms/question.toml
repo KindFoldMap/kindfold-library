@@ -19,6 +19,12 @@ says  = "what we found out; left out as long as nobody knows"
 show  = "text"
 label = "answer"
 
+[does.answer]
+label = "Write the answer"
+says  = "what was found out"
+asks  = "What did you find out?"
+sets  = "answer"
+
 [draw]
 as     = "row"
 shape  = "ticked"

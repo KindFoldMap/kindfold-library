@@ -1,6 +1,6 @@
 is   = "kind"
 like = "thing"
-says = "one step of a job, with a check at its end"
+says = "one part of a job, done in its turn; its check shows that it worked"
 face = "design"
 must = ["check"]
 example = '''

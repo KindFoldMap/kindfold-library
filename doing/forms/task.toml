@@ -1,6 +1,6 @@
 is   = "kind"
 like = "thing"
-says = "something one of us still has to do, or has done"
+says = "one thing on a to-do list: who does it, and a tick when it is done"
 side = ["who", "done", "saw", "needs", "links"]
 face = "design"
 must = ["who"]
